@@ -29,3 +29,19 @@
     - a = 10 b = a a = 20
     - It does not change b 
     - Rather python create new object of 20 and binds a to it
+
+## Day 3
+
+- Made 4 Scripts Based on concept I had learnt today
+    - compound_interst.py
+    - llm_cost_calculator.py
+    - prompt_sanitation.py
+    - tax_slab_calculator.py
+
+- Tried new git and linux commands
+    - git diff
+        - to know the changes in the codes
+    - grep
+        - to find any pattern 
+    - wc 
+        - to count words
