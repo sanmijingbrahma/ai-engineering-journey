@@ -45,3 +45,14 @@
         - to find any pattern 
     - wc 
         - to count words
+
+## Day 4
+
+- Fixed Day 3 Bugs
+
+- Today learnt loop and build 4 scripts
+    - safe_llm_config
+    - epoch_simulator
+    - text_scaner
+    - password_checker_v2
+        - Improved it 
